@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:12:52+08:00",
+  "generated_at": "2026-12-04T10:18:18+08:00",
   "source": "D:\\Evan\\AI-KnowledgeHub",
   "destination": "D:\\Evan\\Codes\\obsidian\\vault",
-  "files": 4608,
-  "bytes": 70945135,
-  "copied_or_updated": 17,
-  "unchanged": 4591,
+  "files": 4614,
+  "bytes": 70970069,
+  "copied_or_updated": 15,
+  "unchanged": 4599,
   "removed": 0,
   "excluded_sensitive_paths": [
     ".obsidian/bookmarks.json",
@@ -54,8 +54,8 @@
     },
     {
       "path": "00_Codex工作索引.md",
-      "bytes": 16497,
-      "sha256": "3a9309d3962e685c001b8cefd2c709bec36e8d8ab52c0535938f99cef1a8d42c"
+      "bytes": 16962,
+      "sha256": "57f43c999b526a79b4b7f09eca9af09badac5b35bceea0ca24b209476065859a"
     },
     {
       "path": "00_Dashboard/00_操作台.md",
@@ -1563,6 +1563,11 @@
       "sha256": "d1dadaa89ec7c8dc351894c2059fc5320059d06e9998608198e3006e37d9cb41"
     },
     {
+      "path": "00_Inbox/修复理伟预测看板目录校验兼容_2026-12-03.md",
+      "bytes": 1621,
+      "sha256": "c71f2cfd0123eddb7ab34c68e9dd9c0734d70c2ebe682ac75dbbebcc0797fa0c"
+    },
+    {
       "path": "00_Inbox/修复野人日报市场门与响应边界_2026-10-26.md",
       "bytes": 1068,
       "sha256": "e73741a5756740d77e6f22e4321be89cc3bea6631dfbc0f7c8c8a634d225a08f"
@@ -1601,6 +1606,11 @@
       "path": "00_Inbox/完成Chrome_Edge_飞书安全缓存清理_2026-11-13.md",
       "bytes": 2417,
       "sha256": "3d6e9c62eb37cc02ac5c66d7cd0a0381eb693ba47c15dfbea51216cea1223b7f"
+    },
+    {
+      "path": "00_Inbox/完成信源管理第二节点兼容验收_2026-12-03.md",
+      "bytes": 1412,
+      "sha256": "90cf8398c3ed51173be8e4bdde67131153cecb38c2c5461e8c5adba5ba197251"
     },
     {
       "path": "00_Inbox/审计飞书作业误触发同步_2026-11-05.md",
@@ -1654,13 +1664,13 @@
     },
     {
       "path": "00_Inbox/补齐ai-stock迁移增量与历史验收_2026-11-23.md",
-      "bytes": 1452,
-      "sha256": "4c4dd99b10726f11768f50428680e9b90c7749d639ce072fd28a932c7c81ac3f"
+      "bytes": 2263,
+      "sha256": "ff2028fbd43e8310418497753398f13046d38466c853598271c7e35c465dba7c"
     },
     {
       "path": "00_Inbox/解决理伟预测看板发布磁盘余量_2026-11-30.md",
-      "bytes": 1510,
-      "sha256": "d31bdc44c7a9cd5b67fe4721360c2c6df552a1b38e2a735003d827aa613f88f6"
+      "bytes": 2225,
+      "sha256": "63f257249423326d6893e7bc5a82331e779daeaf3a1f43d5e3645973ab9ace6f"
     },
     {
       "path": "00_Inbox/账号管理搜索修复待发布_2026-09-08.md",
@@ -21899,8 +21909,8 @@
     },
     {
       "path": "80_复盘与版本演化/00_MOC_复盘与版本演化.md",
-      "bytes": 15638,
-      "sha256": "8078d320742dadb898bf7552f0658498b42d5f953e45b7ab19b726ac3c7e0539"
+      "bytes": 16103,
+      "sha256": "699d2c208c375651770f533bd021607a274c92370c5305d5c27d136ba6280bd4"
     },
     {
       "path": "80_复盘与版本演化/2026-W23_Codex会话台账.md",
@@ -22299,18 +22309,18 @@
     },
     {
       "path": "80_复盘与版本演化/2026-W49_Codex会话台账.md",
-      "bytes": 3467,
-      "sha256": "56ac2ece0a0a49ad92fca8359914f6fa1d83a49e28281ddf570b1d0694318120"
+      "bytes": 6577,
+      "sha256": "1da9a4cbac793d13c6e808d9d14f52b91bbf313dd6fa2b35de990c3c93bbf1e9"
     },
     {
       "path": "80_复盘与版本演化/2026-W49_Codex工作周报.md",
-      "bytes": 6368,
-      "sha256": "3ebd372088519ce21b856bb16655bae3d6bc36149bc0a064074328ec22a58a49"
+      "bytes": 12278,
+      "sha256": "71aad1f32d1e6a7faef28e1992be92747557362f08ae299c6b945f384686c7f0"
     },
     {
       "path": "80_复盘与版本演化/2026-W49_Codex资产与待办索引.md",
-      "bytes": 2853,
-      "sha256": "23d5eed777584daaef47286385049bd8ce70945436778fce42ace496805b8c0d"
+      "bytes": 5133,
+      "sha256": "594158f39b24e7fa65fc20228109d8425c1992820f23bd400f9a9ed74983b32b"
     },
     {
       "path": "80_复盘与版本演化/AI-Stock战法审计与优化前后对比_2026-09-05.md",
@@ -22423,6 +22433,11 @@
       "sha256": "b207c45168ce343dada035046b9b42beb4f8b91b45a5a76c2155a1576fa03896"
     },
     {
+      "path": "80_复盘与版本演化/S老师全来源SFT候选_2026-12-02.md",
+      "bytes": 1788,
+      "sha256": "8bae62034f6f25bb25c2ac9560aa52afa8bede43bda425f340719805d129e544"
+    },
+    {
       "path": "80_复盘与版本演化/S老师剪辑素材库与卫星主题成片_2026-11-26.md",
       "bytes": 2077,
       "sha256": "9a3b91b6f3a10b4f8846d920d5294175edc9f1fe52482895d88cbdea635702de"
@@ -22519,8 +22534,13 @@
     },
     {
       "path": "80_复盘与版本演化/ai-stock新ECS迁移与备份_2026-11-23.md",
-      "bytes": 2138,
-      "sha256": "8e7583eb02479df15bf1397bd944c60a38656033c2057860f1d02684cd92ebcc"
+      "bytes": 2688,
+      "sha256": "e7792ef83f5b260d54480c9900310211f50a051872eefcf25900cf9a510b87a8"
+    },
+    {
+      "path": "80_复盘与版本演化/ai-stock新站增量同步与量能恢复_2026-12-02.md",
+      "bytes": 1723,
+      "sha256": "c0274bef81bc81f7383d86ac513a00ee607284b10b9b2b0124e1c24cd4b0d104"
     },
     {
       "path": "80_复盘与版本演化/ai-stock机构研报研究生产发布_2026-10-11.md",
@@ -22643,6 +22663,11 @@
       "sha256": "f57399f0794070a8fd5f2440f68c62dfff15d6bfd801c734be0367cee30bc8b0"
     },
     {
+      "path": "80_复盘与版本演化/信源管理知识库AI化生产演化_2026-12-02_to_03.md",
+      "bytes": 2540,
+      "sha256": "53316fb7809694c12c2211d9fd2ac692a29949ca4be68bd2f3a0c434abfa4f39"
+    },
+    {
       "path": "80_复盘与版本演化/全市场S100两期基金重仓生产发布_2026-11-04.md",
       "bytes": 2006,
       "sha256": "f2deda8e90642f3a45de16f502a031204511d5ea508e76af0eb3b40fedb0ee95"
@@ -22736,6 +22761,11 @@
       "path": "80_复盘与版本演化/生产发布Skill迁移包与视频资产_2026-11-23_to_24.md",
       "bytes": 1986,
       "sha256": "a5330c4ae1890fbf585d7988f871acc59a93484d073246f6e2bb0043d9808677"
+    },
+    {
+      "path": "80_复盘与版本演化/第一性原理与鸿蒙本地短视频_2026-12-02_to_03.md",
+      "bytes": 1729,
+      "sha256": "085774009a2c4edc69a425e01e2715ca018ec4d9e0999e7e01c1401b108daae2"
     },
     {
       "path": "80_复盘与版本演化/第一性原理个人成长拆解卡生产发布_2026-10-20.md",
@@ -22899,8 +22929,8 @@
     },
     {
       "path": "_ops/codex_obsidian_sync_state.json",
-      "bytes": 1764,
-      "sha256": "a2b03bd3d4e3f09ffa56552a55333520107262a28c0cbafca85672b764e732ca"
+      "bytes": 1579,
+      "sha256": "87b62d671c81fd79f3c8c7c9fb547853d66c399e96393e4695c604f95c2f32da"
     },
     {
       "path": "_ops/external_media_manifest.csv",

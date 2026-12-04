@@ -1,23 +1,21 @@
 {
-  "last_synced_through": "2026-12-01",
-  "updated_at": "2026-12-01T02:11:14+00:00",
+  "last_synced_through": "2026-12-04",
+  "updated_at": "2026-12-04T02:16:08+00:00",
   "last_sync_note_files": [
-    "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\2026-W48_Codex工作周报.md",
-    "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\2026-W48_Codex会话台账.md",
-    "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\2026-W48_Codex资产与待办索引.md",
     "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\2026-W49_Codex工作周报.md",
     "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\2026-W49_Codex会话台账.md",
     "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\2026-W49_Codex资产与待办索引.md",
-    "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\S老师剪辑素材库与卫星主题成片_2026-11-26.md",
-    "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\产业公司投研车间生产演化_2026-11-26_to_27.md",
-    "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\kd_demo全量Qdrant与生产RAG切换_2026-11-30.md",
-    "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\SF课程SFT评阅生产发布_2026-12-01.md",
-    "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\Qdrant原文章Chunk检索本地实现_2026-11-30.md",
-    "D:\\Evan\\AI-KnowledgeHub\\00_Inbox\\复核产业投研生产回归与数据缺口_2026-11-26.md",
-    "D:\\Evan\\AI-KnowledgeHub\\00_Inbox\\发布Qdrant原文章Chunk筛选功能_2026-11-30.md",
+    "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\ai-stock新站增量同步与量能恢复_2026-12-02.md",
+    "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\信源管理知识库AI化生产演化_2026-12-02_to_03.md",
+    "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\S老师全来源SFT候选_2026-12-02.md",
+    "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\第一性原理与鸿蒙本地短视频_2026-12-02_to_03.md",
+    "D:\\Evan\\AI-KnowledgeHub\\00_Inbox\\完成信源管理第二节点兼容验收_2026-12-03.md",
+    "D:\\Evan\\AI-KnowledgeHub\\00_Inbox\\修复理伟预测看板目录校验兼容_2026-12-03.md",
     "D:\\Evan\\AI-KnowledgeHub\\00_Inbox\\解决理伟预测看板发布磁盘余量_2026-11-30.md",
+    "D:\\Evan\\AI-KnowledgeHub\\00_Inbox\\补齐ai-stock迁移增量与历史验收_2026-11-23.md",
+    "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\ai-stock新ECS迁移与备份_2026-11-23.md",
     "D:\\Evan\\AI-KnowledgeHub\\00_Codex工作索引.md",
     "D:\\Evan\\AI-KnowledgeHub\\80_复盘与版本演化\\00_MOC_复盘与版本演化.md"
   ],
-  "previous_last_synced_through": "2026-11-25"
+  "previous_last_synced_through": "2026-12-01"
 }
