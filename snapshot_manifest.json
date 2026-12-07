@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T10:18:18+08:00",
+  "generated_at": "2026-12-07T10:06:35+08:00",
   "source": "D:\\Evan\\AI-KnowledgeHub",
   "destination": "D:\\Evan\\Codes\\obsidian\\vault",
-  "files": 4614,
-  "bytes": 70970069,
-  "copied_or_updated": 15,
-  "unchanged": 4599,
+  "files": 4621,
+  "bytes": 70987638,
+  "copied_or_updated": 13,
+  "unchanged": 4608,
   "removed": 0,
   "excluded_sensitive_paths": [
     ".obsidian/bookmarks.json",
@@ -54,8 +54,8 @@
     },
     {
       "path": "00_Codex工作索引.md",
-      "bytes": 16962,
-      "sha256": "57f43c999b526a79b4b7f09eca9af09badac5b35bceea0ca24b209476065859a"
+      "bytes": 17486,
+      "sha256": "2f4fd4d6e42dfa5395dc8937316a1c52fde762518aaf82ae3aab034d8ec2ae37"
     },
     {
       "path": "00_Dashboard/00_操作台.md",
@@ -1651,6 +1651,11 @@
       "path": "00_Inbox/核对S老师本地HTML发布边界_2026-11-19.md",
       "bytes": 1614,
       "sha256": "f8c04f3b23cbc36d62a38ccc4f28e2b11ba2662c593e25d57f5710bfcbdb8689"
+    },
+    {
+      "path": "00_Inbox/核对州桥短视频配乐与素材授权_2026-12-06.md",
+      "bytes": 1309,
+      "sha256": "f9fdb36b42498f1bdc3dcd4c233dbec221c2f83d17fb45c371164ced81f06c05"
     },
     {
       "path": "00_Inbox/核查高反差成语04-08素材包缺失_2026-11-22.md",
@@ -21909,8 +21914,8 @@
     },
     {
       "path": "80_复盘与版本演化/00_MOC_复盘与版本演化.md",
-      "bytes": 16103,
-      "sha256": "699d2c208c375651770f533bd021607a274c92370c5305d5c27d136ba6280bd4"
+      "bytes": 16627,
+      "sha256": "cd1c95ebb4288ab59b71e03ebcc5bbd1432f88ba31b58836a9b6c822e352f269"
     },
     {
       "path": "80_复盘与版本演化/2026-W23_Codex会话台账.md",
@@ -22309,18 +22314,33 @@
     },
     {
       "path": "80_复盘与版本演化/2026-W49_Codex会话台账.md",
-      "bytes": 6577,
-      "sha256": "1da9a4cbac793d13c6e808d9d14f52b91bbf313dd6fa2b35de990c3c93bbf1e9"
+      "bytes": 7712,
+      "sha256": "7696a6f801ae1984545544535b73ab28069597494e98ef3304d88e993842c008"
     },
     {
       "path": "80_复盘与版本演化/2026-W49_Codex工作周报.md",
-      "bytes": 12278,
-      "sha256": "71aad1f32d1e6a7faef28e1992be92747557362f08ae299c6b945f384686c7f0"
+      "bytes": 15934,
+      "sha256": "dc392376ba353e4604c571104c7cf7c26a49fc09cb4ca6a2a3038a1326fbb137"
     },
     {
       "path": "80_复盘与版本演化/2026-W49_Codex资产与待办索引.md",
-      "bytes": 5133,
-      "sha256": "594158f39b24e7fa65fc20228109d8425c1992820f23bd400f9a9ed74983b32b"
+      "bytes": 6248,
+      "sha256": "78508871f38798d104e90a362f771d9ca73a107fc0c11da547c90229be8ca095"
+    },
+    {
+      "path": "80_复盘与版本演化/2026-W50_Codex会话台账.md",
+      "bytes": 888,
+      "sha256": "0d74a2ac649fa3d3040fdb082243b3840be27bbc0ec0812618b8f7e6adc30087"
+    },
+    {
+      "path": "80_复盘与版本演化/2026-W50_Codex工作周报.md",
+      "bytes": 2063,
+      "sha256": "c3d118cf2346694dd0f12fea459d017a77932029c58edb544d79d58ef9128c1d"
+    },
+    {
+      "path": "80_复盘与版本演化/2026-W50_Codex资产与待办索引.md",
+      "bytes": 1046,
+      "sha256": "1c69d13c729f8f009db7c76ff9c27409e37ef3f2e3b45d48e1458288e5f47a85"
     },
     {
       "path": "80_复盘与版本演化/AI-Stock战法审计与优化前后对比_2026-09-05.md",
@@ -22833,6 +22853,11 @@
       "sha256": "bb4dd907284663239253cdc8fec166269237d70b7ce4d3abc58f811092f9188b"
     },
     {
+      "path": "80_复盘与版本演化/财经日报周报来源分区生产发布_2026-12-05_to_06.md",
+      "bytes": 2268,
+      "sha256": "0ab6c37bb198bd01ea236954e041c81b0ef50748d0c8f374f98c86391d273b5f"
+    },
+    {
       "path": "80_复盘与版本演化/财经热点编辑部14天计划与Skill方案_2026-10-20.md",
       "bytes": 4015,
       "sha256": "1347277ee539b5ec83768ed2be0559711d8e8d0f88ecfadf698a0be7e00e7fa6"
@@ -22866,6 +22891,16 @@
       "path": "80_复盘与版本演化/长鑫4F²跨代研发分镜素材包_2026-10-11.md",
       "bytes": 1523,
       "sha256": "a2f8f6ff3f04aa6348997a1bf0a6dc51acefa3bce25a5155a35c628bf8a687ea"
+    },
+    {
+      "path": "80_复盘与版本演化/阿灯天问二号与州桥本地短视频_2026-12-06.md",
+      "bytes": 1740,
+      "sha256": "b833cf187dd7650f08e017120489f60ed4f94949a22bb960f21049e047fc752e"
+    },
+    {
+      "path": "80_复盘与版本演化/阿灯金乌珠海本地成片与封面_2026-12-07.md",
+      "bytes": 1531,
+      "sha256": "31f85e731e98c12217b2e2adc3b84ad417a95f9304079f70f7d2a197dc21d2b7"
     },
     {
       "path": "80_复盘与版本演化/韩国股市素材包与真实试剪_2026-10-19_to_2026-10-21.md",
@@ -22929,8 +22964,8 @@
     },
     {
       "path": "_ops/codex_obsidian_sync_state.json",
-      "bytes": 1579,
-      "sha256": "87b62d671c81fd79f3c8c7c9fb547853d66c399e96393e4695c604f95c2f32da"
+      "bytes": 1349,
+      "sha256": "ccfda35a7a04c0d6b92391fd9257505430b0ef6fcda8c484582ff348e170c922"
     },
     {
       "path": "_ops/external_media_manifest.csv",
