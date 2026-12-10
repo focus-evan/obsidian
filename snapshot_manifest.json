@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T10:06:35+08:00",
+  "generated_at": "2026-12-10T10:15:09+08:00",
   "source": "D:\\Evan\\AI-KnowledgeHub",
   "destination": "D:\\Evan\\Codes\\obsidian\\vault",
-  "files": 4621,
-  "bytes": 70987638,
-  "copied_or_updated": 13,
-  "unchanged": 4608,
+  "files": 4626,
+  "bytes": 71005028,
+  "copied_or_updated": 11,
+  "unchanged": 4615,
   "removed": 0,
   "excluded_sensitive_paths": [
     ".obsidian/bookmarks.json",
@@ -54,8 +54,8 @@
     },
     {
       "path": "00_Codex工作索引.md",
-      "bytes": 17486,
-      "sha256": "2f4fd4d6e42dfa5395dc8937316a1c52fde762518aaf82ae3aab034d8ec2ae37"
+      "bytes": 17860,
+      "sha256": "dec047ab08bf04d99c51b5cf3a41cac0706d729e8db01c3545608af85b9197c8"
     },
     {
       "path": "00_Dashboard/00_操作台.md",
@@ -1686,6 +1686,11 @@
       "path": "00_Inbox/部署四战法军训版V10_2026-08-30.md",
       "bytes": 760,
       "sha256": "20e43c045a9a084c68fa626e8c7e7bcd302e9c2b6dbafd605bcd56c480a003da"
+    },
+    {
+      "path": "00_Inbox/验收Qwen3-32B百炼首轮试训_2026-12-10.md",
+      "bytes": 1335,
+      "sha256": "31cccce1fc5b1dd17f3636afb7201fff23a11c99f2efae1da728d4cfccd9569b"
     },
     {
       "path": "00_Index.md",
@@ -21914,8 +21919,8 @@
     },
     {
       "path": "80_复盘与版本演化/00_MOC_复盘与版本演化.md",
-      "bytes": 16627,
-      "sha256": "cd1c95ebb4288ab59b71e03ebcc5bbd1432f88ba31b58836a9b6c822e352f269"
+      "bytes": 17001,
+      "sha256": "040155717d63863068a46768a4fce7c97ce3b3bab7d9f7fc506d18be402e6085"
     },
     {
       "path": "80_复盘与版本演化/2026-W23_Codex会话台账.md",
@@ -22329,18 +22334,18 @@
     },
     {
       "path": "80_复盘与版本演化/2026-W50_Codex会话台账.md",
-      "bytes": 888,
-      "sha256": "0d74a2ac649fa3d3040fdb082243b3840be27bbc0ec0812618b8f7e6adc30087"
+      "bytes": 2767,
+      "sha256": "f6d307fd18a9d93f73dfcfc8512b89d2154b3d99bcb205ec5f2a054f49251a0b"
     },
     {
       "path": "80_复盘与版本演化/2026-W50_Codex工作周报.md",
-      "bytes": 2063,
-      "sha256": "c3d118cf2346694dd0f12fea459d017a77932029c58edb544d79d58ef9128c1d"
+      "bytes": 7251,
+      "sha256": "f230256861caeb22e2cebdd03255c8c5e14fd2585d28358d9bf1dc4b55e1e1d2"
     },
     {
       "path": "80_复盘与版本演化/2026-W50_Codex资产与待办索引.md",
-      "bytes": 1046,
-      "sha256": "1c69d13c729f8f009db7c76ff9c27409e37ef3f2e3b45d48e1458288e5f47a85"
+      "bytes": 2531,
+      "sha256": "3eefce039356b333a62c1f35bfb10f1e706b9352ca2fcfeb7bfdfb172cc032fa"
     },
     {
       "path": "80_复盘与版本演化/AI-Stock战法审计与优化前后对比_2026-09-05.md",
@@ -22383,6 +22388,11 @@
       "sha256": "29b77578a01c5ce317248d2d454fb8ec0143cc34ccb69106e687adfcc80cd6ab"
     },
     {
+      "path": "80_复盘与版本演化/C盘缓存清理与高CPU定位_2026-12-09.md",
+      "bytes": 1652,
+      "sha256": "db78d03aff68c3a87b7badef5a85c845ecfb144a71b763d9a978b294f3d6e8af"
+    },
+    {
       "path": "80_复盘与版本演化/DIM12_500股批次吞吐诊断_2026-09-09.md",
       "bytes": 1804,
       "sha256": "28a61abe24de016fbc524d8bcd42f3d7fffe44b969665ebb00fe06fd09a3d03f"
@@ -22411,6 +22421,11 @@
       "path": "80_复盘与版本演化/Qdrant原文章Chunk检索本地实现_2026-11-30.md",
       "bytes": 1819,
       "sha256": "b56d8e668a3223c1d8f72dac43e0674c7c2832e0564664bf3378e9243c8093da"
+    },
+    {
+      "path": "80_复盘与版本演化/Qwen3-32B百炼首轮试训准备_2026-12-10.md",
+      "bytes": 1875,
+      "sha256": "982cb7c4a907c9707422d6bca4dab65e0fb4559003cdc1ecbde17071cf0d9aa7"
     },
     {
       "path": "80_复盘与版本演化/RDS学习历史表归档清空_2026-10-04.md",
@@ -22853,6 +22868,11 @@
       "sha256": "bb4dd907284663239253cdc8fec166269237d70b7ce4d3abc58f811092f9188b"
     },
     {
+      "path": "80_复盘与版本演化/财经快讯整点同步生产发布_2026-12-08.md",
+      "bytes": 1484,
+      "sha256": "a8b252ab49d02daa95be638920cf99237422f191729921a48c40f55d97386a80"
+    },
+    {
       "path": "80_复盘与版本演化/财经日报周报来源分区生产发布_2026-12-05_to_06.md",
       "bytes": 2268,
       "sha256": "0ab6c37bb198bd01ea236954e041c81b0ef50748d0c8f374f98c86391d273b5f"
@@ -22896,6 +22916,11 @@
       "path": "80_复盘与版本演化/阿灯天问二号与州桥本地短视频_2026-12-06.md",
       "bytes": 1740,
       "sha256": "b833cf187dd7650f08e017120489f60ed4f94949a22bb960f21049e047fc752e"
+    },
+    {
+      "path": "80_复盘与版本演化/阿灯流程更新与Neuralink本地成片_2026-12-09.md",
+      "bytes": 1946,
+      "sha256": "83160be05ce2e70b63169b05c443a98b1e81c332ef7254911f35041df2352e5c"
     },
     {
       "path": "80_复盘与版本演化/阿灯金乌珠海本地成片与封面_2026-12-07.md",
@@ -22964,8 +22989,8 @@
     },
     {
       "path": "_ops/codex_obsidian_sync_state.json",
-      "bytes": 1349,
-      "sha256": "ccfda35a7a04c0d6b92391fd9257505430b0ef6fcda8c484582ff348e170c922"
+      "bytes": 1147,
+      "sha256": "603e2ea927f554018b47b05661cb3ae146dfb891c3085dda63be8781afa21a6b"
     },
     {
       "path": "_ops/external_media_manifest.csv",
