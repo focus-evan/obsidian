@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T10:18:43+08:00",
+  "generated_at": "2026-12-16T10:25:19+08:00",
   "source": "D:\\Evan\\AI-KnowledgeHub",
   "destination": "D:\\Evan\\Codes\\obsidian\\vault",
-  "files": 4632,
-  "bytes": 71026405,
-  "copied_or_updated": 12,
-  "unchanged": 4620,
+  "files": 4644,
+  "bytes": 71057119,
+  "copied_or_updated": 19,
+  "unchanged": 4625,
   "removed": 0,
   "excluded_sensitive_paths": [
     ".obsidian/bookmarks.json",
@@ -54,8 +54,8 @@
     },
     {
       "path": "00_Codex工作索引.md",
-      "bytes": 18328,
-      "sha256": "870c3b5258a5569e6247bfc0be6b03dea03758cc7d918f49895c1aaee4088dd1"
+      "bytes": 19204,
+      "sha256": "e86e6bd8f2225024b629971dd35be697ad8e068be48db8002c1494bd7b1d0c98"
     },
     {
       "path": "00_Dashboard/00_操作台.md",
@@ -1583,6 +1583,11 @@
       "sha256": "7337279f6115a7409bb1a928612c56f1ba066dd699fd55df0344e5a64c133bd5"
     },
     {
+      "path": "00_Inbox/发布信源管理与宝藏GPT一期联动_2026-12-15.md",
+      "bytes": 1372,
+      "sha256": "bf50d7396fe14d550cad0fad27d7d026fe062aa9ad803d4330a0a82b2c08b41d"
+    },
+    {
       "path": "00_Inbox/发布前核对mgnt体验提交_2026-08-23.md",
       "bytes": 1061,
       "sha256": "ee042bd2d87c613caa819be402dd47c8d6ddfd1c4b371f842561481690a908a7"
@@ -1643,6 +1648,11 @@
       "sha256": "113f6d5f03cc9f8fbe4608dd4f58c68c330a9e82dff0bead03b0b31be819678e"
     },
     {
+      "path": "00_Inbox/接管已暂停的跨机自动化_2026-12-15.md",
+      "bytes": 1344,
+      "sha256": "f5a0d15f29966497925da94f2d53af55f9197a78e38c3194713f6883ce8fd5f7"
+    },
+    {
       "path": "00_Inbox/替换邓普顿视频生成素材为真实素材_2026-09-29.md",
       "bytes": 848,
       "sha256": "b25214a6c304d31b896d7c886a1b53a113f82e6526bb198c8a6e8f97a75eb6d1"
@@ -1681,6 +1691,11 @@
       "path": "00_Inbox/解决理伟预测看板发布磁盘余量_2026-11-30.md",
       "bytes": 2225,
       "sha256": "63f257249423326d6893e7bc5a82331e779daeaf3a1f43d5e3645973ab9ace6f"
+    },
+    {
+      "path": "00_Inbox/证书续期与网站入口复核_2026-12-15.md",
+      "bytes": 1148,
+      "sha256": "500499072a76608320b3ed33efdbbbe686c72db5323b9412325275403b3c6bd2"
     },
     {
       "path": "00_Inbox/账号管理搜索修复待发布_2026-09-08.md",
@@ -21924,8 +21939,8 @@
     },
     {
       "path": "80_复盘与版本演化/00_MOC_复盘与版本演化.md",
-      "bytes": 17469,
-      "sha256": "1cc178ff17e8ffdd0d272e3397413af6848fb1344608e161aecc44a38ad1839b"
+      "bytes": 18345,
+      "sha256": "a7ea03c6ea34acb1632bf7ca142c5d58bb257502cd050dca3aecec19a43669d6"
     },
     {
       "path": "80_复盘与版本演化/2026-W23_Codex会话台账.md",
@@ -22339,18 +22354,33 @@
     },
     {
       "path": "80_复盘与版本演化/2026-W50_Codex会话台账.md",
-      "bytes": 6118,
-      "sha256": "714b526b163781ab1d1f38e2193d58a35f1096fefd5161f71d8fda4b445a4106"
+      "bytes": 6696,
+      "sha256": "d20d26dacf0c96d41c038f7251f9f4305db72d6ee0eb7b4370391b63e3d6cc21"
     },
     {
       "path": "80_复盘与版本演化/2026-W50_Codex工作周报.md",
-      "bytes": 12770,
-      "sha256": "7143347fe4cf13b227b3456b30a3d5750e7ebb4de680708c97754c0e715c7402"
+      "bytes": 13451,
+      "sha256": "427d1275f57c155374abf32de3c68cbec5be9263d9b6756a01db907d5ab61e75"
     },
     {
       "path": "80_复盘与版本演化/2026-W50_Codex资产与待办索引.md",
-      "bytes": 4344,
-      "sha256": "48fe185945978d8b0f1f0f0b152c8c44886d58b9f528c1395070f1d2366c295c"
+      "bytes": 4700,
+      "sha256": "7e7971da1e70c7e1fbb6e96e1cbc76b4b2c61cf59b3f2920f729d6196d70fd11"
+    },
+    {
+      "path": "80_复盘与版本演化/2026-W51_Codex会话台账.md",
+      "bytes": 2923,
+      "sha256": "e4f51335c8200872821fb25f3a20fa050f77a93c11b1cd15bcd115dc35c64473"
+    },
+    {
+      "path": "80_复盘与版本演化/2026-W51_Codex工作周报.md",
+      "bytes": 6725,
+      "sha256": "a36839e7d3927ba118557285be9be73c4222b9791d10224bfd9ffb03ab28f935"
+    },
+    {
+      "path": "80_复盘与版本演化/2026-W51_Codex资产与待办索引.md",
+      "bytes": 2654,
+      "sha256": "b7e5698fd9bbdfbb5d49886cb927cb6e00fa726f4b9dd81578ba9e2a78ce6d44"
     },
     {
       "path": "80_复盘与版本演化/AI-Stock战法审计与优化前后对比_2026-09-05.md",
@@ -22506,6 +22536,11 @@
       "path": "80_复盘与版本演化/S老师语料索引与本地浏览页更新_2026-11-18.md",
       "bytes": 1739,
       "sha256": "bae490cbadb6ebc93f80e8adca6183cc7d8b7086ec229e55262963a12b0319b1"
+    },
+    {
+      "path": "80_复盘与版本演化/S老师课程对齐与转录资产_2026-12-15.md",
+      "bytes": 1548,
+      "sha256": "b6634ee9018d0b8440991e7b3a41f52620369cc5ad543b8f554cb96296fabc09"
     },
     {
       "path": "80_复盘与版本演化/S量化五维PK不限家公司生产发布_2026-11-10.md",
@@ -22688,6 +22723,16 @@
       "sha256": "9bac2932ac88c6fdb3bad34f5ded8b5777285697278b987be06fded853525e1d"
     },
     {
+      "path": "80_复盘与版本演化/七处TLS证书更换与遗留入口_2026-12-15.md",
+      "bytes": 1498,
+      "sha256": "3bbf7f0201febbb33d0c268c827fdce5542d059ecef3e2832ea0381b75e3e055"
+    },
+    {
+      "path": "80_复盘与版本演化/两项自动化迁移包与原机暂停_2026-12-15.md",
+      "bytes": 1860,
+      "sha256": "90dd7645391aa82c589831f1ee5e261ff478f5993d6894c7e6bbd156ac869aae"
+    },
+    {
       "path": "80_复盘与版本演化/个人持仓复盘_2026-06-07.md",
       "bytes": 5036,
       "sha256": "5391ba131edffe94d1c1963db9de5d5afbe30ca23c1ef5e99f064e74777358ec"
@@ -22699,8 +22744,8 @@
     },
     {
       "path": "80_复盘与版本演化/个人首页隔夜持仓功能生产发布_2026-12-13.md",
-      "bytes": 1639,
-      "sha256": "fadacdd6a1a9897ca0049bb939c4e0e61742881b3268b3fef467d9d01be01de6"
+      "bytes": 2141,
+      "sha256": "2c672021f3d20abdeaf59adde2e8e02e1032ff4af39854751526bc0f5a2c97e7"
     },
     {
       "path": "80_复盘与版本演化/五年安全边际与PE历史生产演化_2026-11-04_to_2026-11-05.md",
@@ -22711,6 +22756,11 @@
       "path": "80_复盘与版本演化/产业公司投研车间生产演化_2026-11-26_to_27.md",
       "bytes": 2263,
       "sha256": "f57399f0794070a8fd5f2440f68c62dfff15d6bfd801c734be0367cee30bc8b0"
+    },
+    {
+      "path": "80_复盘与版本演化/信源宝藏GPT一期本地联调_2026-12-15.md",
+      "bytes": 1813,
+      "sha256": "35017e6cc8a74d3e95ada285aa53cf6aab8fd7eec16e128c7f143090e92ed7c9"
     },
     {
       "path": "80_复盘与版本演化/信源管理知识库AI化生产演化_2026-12-02_to_03.md",
@@ -22883,6 +22933,11 @@
       "sha256": "bb4dd907284663239253cdc8fec166269237d70b7ce4d3abc58f811092f9188b"
     },
     {
+      "path": "80_复盘与版本演化/财经周报二次编辑与全文生产更新_2026-12-15.md",
+      "bytes": 1650,
+      "sha256": "795bb053ddfd59771efafa5220057e36358d126ec39191a18497598588bdd6c4"
+    },
+    {
       "path": "80_复盘与版本演化/财经快讯整点同步生产发布_2026-12-08.md",
       "bytes": 1484,
       "sha256": "a8b252ab49d02daa95be638920cf99237422f191729921a48c40f55d97386a80"
@@ -22941,6 +22996,11 @@
       "path": "80_复盘与版本演化/阿灯天问二号与州桥本地短视频_2026-12-06.md",
       "bytes": 1740,
       "sha256": "b833cf187dd7650f08e017120489f60ed4f94949a22bb960f21049e047fc752e"
+    },
+    {
+      "path": "80_复盘与版本演化/阿灯奥迪与苹果视频本地交付_2026-12-14_to_15.md",
+      "bytes": 1600,
+      "sha256": "d94e687942956efefe09c8c37ff6d1f96d9083e2d0e28f8f7ab819b743a0133a"
     },
     {
       "path": "80_复盘与版本演化/阿灯流程更新与Neuralink本地成片_2026-12-09.md",
@@ -23019,8 +23079,8 @@
     },
     {
       "path": "_ops/codex_obsidian_sync_state.json",
-      "bytes": 1274,
-      "sha256": "0855cf1ee72c2b23a5bfb1cf8b62334fc697c086784f7ab2db6e33dadb119412"
+      "bytes": 1984,
+      "sha256": "a63df73eb1625b555d74aff8f6dd1505b3751b170ddcc6c438b38643eb19f6a2"
     },
     {
       "path": "_ops/external_media_manifest.csv",
