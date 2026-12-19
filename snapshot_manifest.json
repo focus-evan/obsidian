@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T10:25:19+08:00",
+  "generated_at": "2026-12-19T10:43:22+08:00",
   "source": "D:\\Evan\\AI-KnowledgeHub",
   "destination": "D:\\Evan\\Codes\\obsidian\\vault",
-  "files": 4644,
-  "bytes": 71057119,
-  "copied_or_updated": 19,
-  "unchanged": 4625,
+  "files": 4649,
+  "bytes": 71073940,
+  "copied_or_updated": 11,
+  "unchanged": 4638,
   "removed": 0,
   "excluded_sensitive_paths": [
     ".obsidian/bookmarks.json",
@@ -54,8 +54,8 @@
     },
     {
       "path": "00_Codex工作索引.md",
-      "bytes": 19204,
-      "sha256": "e86e6bd8f2225024b629971dd35be697ad8e068be48db8002c1494bd7b1d0c98"
+      "bytes": 19578,
+      "sha256": "11a7f78a89eda332be7e7edc420d963a4ac033acefb422bd6bcaf8c09bb3acb5"
     },
     {
       "path": "00_Dashboard/00_操作台.md",
@@ -1653,6 +1653,11 @@
       "sha256": "f5a0d15f29966497925da94f2d53af55f9197a78e38c3194713f6883ce8fd5f7"
     },
     {
+      "path": "00_Inbox/撤换内嵌信源API密钥安装包_2026-12-18.md",
+      "bytes": 1641,
+      "sha256": "20ecbabd81e7070258d8f042124118a74b2fe9a1bc4d3bb70283c0b45bb8fdda"
+    },
+    {
       "path": "00_Inbox/替换邓普顿视频生成素材为真实素材_2026-09-29.md",
       "bytes": 848,
       "sha256": "b25214a6c304d31b896d7c886a1b53a113f82e6526bb198c8a6e8f97a75eb6d1"
@@ -1686,6 +1691,11 @@
       "path": "00_Inbox/补齐ai-stock迁移增量与历史验收_2026-11-23.md",
       "bytes": 2263,
       "sha256": "ff2028fbd43e8310418497753398f13046d38466c853598271c7e35c465dba7c"
+    },
+    {
+      "path": "00_Inbox/补齐黄埔25期六课完整转录_2026-12-17.md",
+      "bytes": 1086,
+      "sha256": "60ced7bfa6e2402fcec4c4f76ce01deddead46d73cd3f7bc94b5a055d0fd7eef"
     },
     {
       "path": "00_Inbox/解决理伟预测看板发布磁盘余量_2026-11-30.md",
@@ -21939,8 +21949,8 @@
     },
     {
       "path": "80_复盘与版本演化/00_MOC_复盘与版本演化.md",
-      "bytes": 18345,
-      "sha256": "a7ea03c6ea34acb1632bf7ca142c5d58bb257502cd050dca3aecec19a43669d6"
+      "bytes": 18719,
+      "sha256": "172a35d4c793b524f940646ec7ebba01f673772cde6c0688b834b5a544472d46"
     },
     {
       "path": "80_复盘与版本演化/2026-W23_Codex会话台账.md",
@@ -22369,18 +22379,18 @@
     },
     {
       "path": "80_复盘与版本演化/2026-W51_Codex会话台账.md",
-      "bytes": 2923,
-      "sha256": "e4f51335c8200872821fb25f3a20fa050f77a93c11b1cd15bcd115dc35c64473"
+      "bytes": 4494,
+      "sha256": "f3b16acd8546464a2bfe601dff9c99898b465298d870facfbcc27e3f13212996"
     },
     {
       "path": "80_复盘与版本演化/2026-W51_Codex工作周报.md",
-      "bytes": 6725,
-      "sha256": "a36839e7d3927ba118557285be9be73c4222b9791d10224bfd9ffb03ab28f935"
+      "bytes": 11814,
+      "sha256": "b7a39bf3c8d8cf0b60e46cf3e12fdd3192e1251b538dae933bd08530ca727edc"
     },
     {
       "path": "80_复盘与版本演化/2026-W51_Codex资产与待办索引.md",
-      "bytes": 2654,
-      "sha256": "b7e5698fd9bbdfbb5d49886cb927cb6e00fa726f4b9dd81578ba9e2a78ce6d44"
+      "bytes": 4323,
+      "sha256": "d8af60cffb99379d8c43615c9a5b16262d88f39513e777f963372e0a05f51b17"
     },
     {
       "path": "80_复盘与版本演化/AI-Stock战法审计与优化前后对比_2026-09-05.md",
@@ -22763,6 +22773,11 @@
       "sha256": "35017e6cc8a74d3e95ada285aa53cf6aab8fd7eec16e128c7f143090e92ed7c9"
     },
     {
+      "path": "80_复盘与版本演化/信源库混合检索小样本实验_2026-12-18.md",
+      "bytes": 1721,
+      "sha256": "fa5f583ac147fe262572749da33da0095e3eedc076e4ca1234b24ea626550967"
+    },
+    {
       "path": "80_复盘与版本演化/信源管理知识库AI化生产演化_2026-12-02_to_03.md",
       "bytes": 2540,
       "sha256": "53316fb7809694c12c2211d9fd2ac692a29949ca4be68bd2f3a0c434abfa4f39"
@@ -22826,6 +22841,11 @@
       "path": "80_复盘与版本演化/宝藏GPT首页与资产配置用户值生产发布_2026-10-31.md",
       "bytes": 1818,
       "sha256": "fd2bdeef712f5b8fdd34f9bbf98ee8a60c9cacf218f0fcc9f2fecc941a39c308"
+    },
+    {
+      "path": "80_复盘与版本演化/微信信源清洗与检索API生产发布_2026-12-18.md",
+      "bytes": 2525,
+      "sha256": "f68052063793e8aa779d53444201be10a3cc43555de9c6e70b50b09bb79babc0"
     },
     {
       "path": "80_复盘与版本演化/投研语料与产业智能体测试迭代_2026-11-23_to_24.md",
@@ -22988,6 +23008,11 @@
       "sha256": "a2f8f6ff3f04aa6348997a1bf0a6dc51acefa3bce25a5155a35c628bf8a687ea"
     },
     {
+      "path": "80_复盘与版本演化/阿灯与战史双平台本地视频_2026-12-17_to_18.md",
+      "bytes": 1608,
+      "sha256": "51ffd7045f0c0af4dfd0c403b112c77fea9ad3fece42fdbb8974849e0d0baac6"
+    },
+    {
       "path": "80_复盘与版本演化/阿灯双平台六片本地交付_2026-12-13.md",
       "bytes": 1659,
       "sha256": "acd1679b5b01d5e70b14dbe48a9f0dc552e520ea62d3b4ce7d2005e0eb488864"
@@ -23079,8 +23104,8 @@
     },
     {
       "path": "_ops/codex_obsidian_sync_state.json",
-      "bytes": 1984,
-      "sha256": "a63df73eb1625b555d74aff8f6dd1505b3751b170ddcc6c438b38643eb19f6a2"
+      "bytes": 1147,
+      "sha256": "b4af9b0e84adeb5e9150145a7938e6052a7845d9f48078abe6816a43b8322eb8"
     },
     {
       "path": "_ops/external_media_manifest.csv",
