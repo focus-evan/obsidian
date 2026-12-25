@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T10:40:02+08:00",
+  "generated_at": "2026-12-25T10:49:30+08:00",
   "source": "D:\\Evan\\AI-KnowledgeHub",
   "destination": "D:\\Evan\\Codes\\obsidian\\vault",
-  "files": 4657,
-  "bytes": 71096894,
-  "copied_or_updated": 14,
-  "unchanged": 4643,
+  "files": 4662,
+  "bytes": 71115421,
+  "copied_or_updated": 11,
+  "unchanged": 4651,
   "removed": 0,
   "excluded_sensitive_paths": [
     ".obsidian/bookmarks.json",
@@ -54,8 +54,8 @@
     },
     {
       "path": "00_Codex工作索引.md",
-      "bytes": 20170,
-      "sha256": "63c4d948dae8bf60998b924e37d185fc6359d4565985d13b300d86c7e308f657"
+      "bytes": 20564,
+      "sha256": "d3e15b7a3472d40fd3199fd73406f723cf8b60b82d5831a25c6ac3b24f0bc11a"
     },
     {
       "path": "00_Dashboard/00_操作台.md",
@@ -1603,6 +1603,11 @@
       "sha256": "8cbbab495e78d101d1605c735f9bcd198ae57d313b0355cb23601c42e31b8f40"
     },
     {
+      "path": "00_Inbox/复核S40量化判分与本地报告入库_2026-12-24.md",
+      "bytes": 1336,
+      "sha256": "909397cb4344f78420dac3ed73f7d9210fc6d14948dafb3102d3aef44ec1444b"
+    },
+    {
       "path": "00_Inbox/复核产业投研生产回归与数据缺口_2026-11-26.md",
       "bytes": 1302,
       "sha256": "f4da0a631502510c8c1cde5f10972003b553b64ddf71a70f408a87c5a36cbf56"
@@ -1621,6 +1626,11 @@
       "path": "00_Inbox/完成信源管理第二节点兼容验收_2026-12-03.md",
       "bytes": 1412,
       "sha256": "90cf8398c3ed51173be8e4bdde67131153cecb38c2c5461e8c5adba5ba197251"
+    },
+    {
+      "path": "00_Inbox/完成公司到赛道定量研究Skill_2026-12-23.md",
+      "bytes": 1208,
+      "sha256": "ecf759c42e738aa56275dcd5e3c1062b16092be4b5c3348e87be00970140fcab"
     },
     {
       "path": "00_Inbox/审计飞书作业误触发同步_2026-11-05.md",
@@ -21959,8 +21969,8 @@
     },
     {
       "path": "80_复盘与版本演化/00_MOC_复盘与版本演化.md",
-      "bytes": 19311,
-      "sha256": "9f2e26bd712f7dcdf007a5ee516b3158eb20a9f27b65319f1857306e1df7f051"
+      "bytes": 19705,
+      "sha256": "2a38a4b1a02237729f493595bc011e767de205d9334d67b221293323785fed1a"
     },
     {
       "path": "80_复盘与版本演化/2026-W23_Codex会话台账.md",
@@ -22404,18 +22414,18 @@
     },
     {
       "path": "80_复盘与版本演化/2026-W52_Codex会话台账.md",
-      "bytes": 2136,
-      "sha256": "a6e8a1f7686a486d5b9db9fba5b9f8a99248311e9b90aec1d46c641ce1241a2c"
+      "bytes": 4878,
+      "sha256": "f3865dee3c2d1c2880539dceffc6edb15dfef9e5a606dca7175466c6aaf126ee"
     },
     {
       "path": "80_复盘与版本演化/2026-W52_Codex工作周报.md",
-      "bytes": 5624,
-      "sha256": "48d7bf288f7fe0cb9b4d1af6cc208d1b834fc10159701bcb5f76d1d99ea5bbbb"
+      "bytes": 10762,
+      "sha256": "81396ca14475bc57034e1bd5f8bd554525faf555d7ff1f0f67773d56cfb6beba"
     },
     {
       "path": "80_复盘与版本演化/2026-W52_Codex资产与待办索引.md",
-      "bytes": 2155,
-      "sha256": "f31c8708a94e0aa174ca3899413a6332e211a8fb60e66d9f14daf4f8ff38f6f4"
+      "bytes": 4199,
+      "sha256": "5fec9f92e0416b4759abd6c829d848d003c5d781051b57824f3e3f9ddbaac545"
     },
     {
       "path": "80_复盘与版本演化/AI-Stock战法审计与优化前后对比_2026-09-05.md",
@@ -22506,6 +22516,11 @@
       "path": "80_复盘与版本演化/S100发布阻断修复_2026-08-27.md",
       "bytes": 851,
       "sha256": "a65089d252092756b866a8756b8a22954e08537402b64b998192c29900fbeddf"
+    },
+    {
+      "path": "80_复盘与版本演化/S40投研工厂量化工位生产演化_2026-12-22_to_24.md",
+      "bytes": 1876,
+      "sha256": "b2d48ca934300d6f4aab794de59463708e7931852bf30b6f7af4e611645b9e92"
     },
     {
       "path": "80_复盘与版本演化/S40赛道数据源与自动采集_2026-12-21_to_22.md",
@@ -22843,6 +22858,11 @@
       "sha256": "e53f4c3510e8ff38a0601daf3b0cfb53ae859dce6f6f1a73958f988f7e678351"
     },
     {
+      "path": "80_复盘与版本演化/定量三体Skill安装与赛道试用_2026-12-24.md",
+      "bytes": 1799,
+      "sha256": "ca20eefc0470369877b0db5d047034dccecc674bd91463e3f050c5989c46be5e"
+    },
+    {
       "path": "80_复盘与版本演化/宝藏AI上下文用量与藏经阁本地开发_2026-10-28_to_2026-10-29.md",
       "bytes": 2632,
       "sha256": "e9db78555cb2f1e260f881c02f03ce3c75cb288c2250180258c162961b4490e1"
@@ -22861,6 +22881,11 @@
       "path": "80_复盘与版本演化/宝藏GPT业务卡片与10X报告直达_2026-11-07_to_2026-11-08.md",
       "bytes": 2289,
       "sha256": "d879a74750c3458c66e1505ee1ac29fda18bacaa81a65c71bb403a6ef5cfe3e3"
+    },
+    {
+      "path": "80_复盘与版本演化/宝藏GPT智能体技能中心生产演化_2026-12-23_to_24.md",
+      "bytes": 1879,
+      "sha256": "f5e3c9b50c52656a491546da45ca8871b182cdc058d4c0ee79518ae25ee5b8ff"
     },
     {
       "path": "80_复盘与版本演化/宝藏GPT流式答复与权限问答生产发布_2026-11-07.md",
@@ -23144,8 +23169,8 @@
     },
     {
       "path": "_ops/codex_obsidian_sync_state.json",
-      "bytes": 1450,
-      "sha256": "9f77135291965c0102990693d7f6790231127342119f310d5a64189628873c6f"
+      "bytes": 1167,
+      "sha256": "8863f3f579a64e6c177215c9486abcddfb6231f5f00c2da0ee1330a5ecb45107"
     },
     {
       "path": "_ops/external_media_manifest.csv",
